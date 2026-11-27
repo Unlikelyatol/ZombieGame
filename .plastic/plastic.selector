@@ -1,0 +1,4 @@
+repository "ghosts@temporary3105@cloud"
+  path "/"
+    br "/main"
+    co "/main"
